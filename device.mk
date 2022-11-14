@@ -268,6 +268,7 @@ PRODUCT_PACKAGES += \
     init.recovery.qcom.rc \
     init.target.rc \
     init.Spacewar.rc \
+    netmgrd.rc \
     ueventd.qcom.rc \
     init.lahaina.perf.rc
 
