@@ -187,6 +187,10 @@ ro.oem_unlock_supported=1
 persist.vendor.qteeconnector.retrying_interval=30
 persist.vendor.qteeconnector.retrying_timeout=2000
 
+# Perf
+ro.vendor.extension_library=libqti-perfd-client.so
+ro.vendor.perf.scroll_opt=true
+
 # Radio
 telephony.lteOnCdmaDevice=1
 persist.radio.multisim.config=dsds
