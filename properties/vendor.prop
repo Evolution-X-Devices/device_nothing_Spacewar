@@ -173,6 +173,10 @@ vendor.gralloc.disable_ubwc=0
 debug.sdm.support_writeback=0
 debug.sf.enable_transaction_tracing=false
 
+# EGL blobcache
+ro.egl.blobcache.multifile=true
+ro.egl.blobcache.multifile_limit=134217728
+
 # Incremental FS
 ro.incremental.enable=yes
 
