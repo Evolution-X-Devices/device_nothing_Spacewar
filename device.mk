@@ -228,7 +228,7 @@ PRODUCT_PACKAGES += \
     fstab.default \
     fstab.default.vendor_ramdisk \
     init.class_main.sh \
-    init.kernel.post_boot.sh \
+    init.kernel.post_boot-yupik.sh \
     init.qcom.rc \
     init.qcom.sh \
     init.qcom.usb.rc \
