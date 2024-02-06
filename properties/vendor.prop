@@ -194,6 +194,8 @@ ro.vendor.perf.scroll_opt=true
 # Radio
 telephony.lteOnCdmaDevice=1
 persist.radio.multisim.config=dsds
+persist.radio.is_vonr_enabled_0=true
+persist.radio.is_vonr_enabled_1=true
 persist.vendor.radio.apm_sim_not_pwdn=1
 persist.vendor.radio.custom_ecc=1
 persist.vendor.radio.enableadvancedscan=true
@@ -202,6 +204,7 @@ persist.vendor.radio.rat_on=combine
 persist.vendor.radio.sib16_support=1
 persist.vendor.qti.telephony.vt_cam_interface=2
 ro.telephony.default_network=33,33
+persist.vendor.vonr_setting_support=1
 
 # Sensors
 persist.vendor.sensors.allow_non_default_discovery=true
