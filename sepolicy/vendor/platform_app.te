@@ -30,3 +30,5 @@ allowxperm platform_app apk_data_file:file ioctl {
   FS_IOC_SETFLAGS
   FS_IOC_GETFLAGS
 };
+
+dontaudit platform_app default_android_service:service_manager { find };
