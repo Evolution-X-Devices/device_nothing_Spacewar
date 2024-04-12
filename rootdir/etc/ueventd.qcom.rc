@@ -244,6 +244,7 @@ firmware_directories /vendor/firmware_mnt/image/ /mnt/vendor/persist/
 /dev/spidev2.0            0660   system     audio
 /dev/spidev22.0           0660   system     audio
 /dev/spidev10.0           0660   system     audio
+/dev/ttyHS0               0660   bluetooth  net_bt
 
 # DVB devices
 /dev/dvb/adapter0/demux*  0440   media       media
