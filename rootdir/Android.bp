@@ -53,6 +53,13 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "init.lahaina.perf.rc",
+    src: "etc/init.lahaina.perf.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
     name: "init.recovery.qcom.rc",
     src: "etc/init.recovery.qcom.rc",
     sub_dir: "init",

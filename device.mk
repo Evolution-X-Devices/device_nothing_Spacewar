@@ -268,7 +268,8 @@ PRODUCT_PACKAGES += \
     init.recovery.qcom.rc \
     init.target.rc \
     init.Spacewar.rc \
-    ueventd.qcom.rc
+    ueventd.qcom.rc \
+    init.lahaina.perf.rc
 
 # ION
 $(call soong_config_set_bool,libion,legacy_impl,true)
