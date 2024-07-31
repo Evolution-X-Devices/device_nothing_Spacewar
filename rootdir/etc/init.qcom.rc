@@ -657,7 +657,7 @@ service vendor.audio-hal /vendor/bin/hw/android.hardware.audio.service
     # setting RLIMIT_RTPRIO allows binder RT priority inheritance
     rlimit rtprio 10 10
     ioprio rt 4
-    task_profiles ProcessCapacityHigh HighPerformance
+    task_profiles AudioAppCapacity
     onrestart restart audioserver
 
 service citsensor-hal-1-1 /vendor/bin/hw/vendor.xiaomi.hardware.citsensorservice@1.1-service
