@@ -497,8 +497,6 @@ vendor/lib64/libcvpcpuRev_skel.so
 vendor/lib64/libdepthcomputation.so
 vendor/lib64/libeepromcutter.so
 vendor/lib64/libhdr_stub.so
-vendor/lib64/libhdrdynamic.so
-vendor/lib64/libhdrdynamicootf.so
 vendor/lib64/libipebpsstriping.so
 vendor/lib64/libipebpsstriping170.so
 vendor/lib64/libjpege.so
