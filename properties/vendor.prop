@@ -212,6 +212,9 @@ persist.dbg.wfc_avail_ovr=1
 # Radio Use Correct IMEI in SIP reg
 persist.vendor.radio.ue_imei_in_sip=1
 
+# Recovery properties
+ro.recovery.batteryless=true
+
 # Sensors
 persist.vendor.sensors.allow_non_default_discovery=true
 persist.vendor.sensors.enable.mag_filter=true
