@@ -1,4 +1,4 @@
-#
+	#
 # Copyright (C) 2022-2025 The LineageOS Project
 #
 # SPDX-License-Identifier: Apache-2.0
@@ -52,6 +52,9 @@ BOARD_KERNEL_CMDLINE := \
     iptable_raw.raw_before_defrag=1 \
     ip6table_raw.raw_before_defrag=1 \
     androidboot.init_fatal_reboot_target=recovery
+
+# Disable serial console
+BOARD_KERNEL_CMDLINE += androidboot.console=0
 
 BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_KERNEL_BASE := 0x00000000
