@@ -204,6 +204,14 @@ persist.vendor.qti.telephony.vt_cam_interface=2
 ro.telephony.default_network=33,33
 persist.vendor.vonr_setting_support=1
 
+# Radio Force enable VoLTE/VoWifi/VT
+persist.dbg.volte_avail_ovr=1
+persist.dbg.vt_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1
+
+# Radio Use Correct IMEI in SIP reg
+persist.vendor.radio.ue_imei_in_sip=1
+
 # Sensors
 persist.vendor.sensors.allow_non_default_discovery=true
 persist.vendor.sensors.enable.mag_filter=true
