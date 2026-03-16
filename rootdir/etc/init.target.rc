@@ -402,3 +402,7 @@ on property:sys.touch.fod_en.enable=1
     write sys/bus/spi/devices/spi0.0/fts_gesture_mode 3
 on property:sys.touch.fod_en.enable=0
     write sys/bus/spi/devices/spi0.0/fts_gesture_mode 4
+
+# Stop statsd
+on property:sys.boot_completed=1
+    stop statsd
