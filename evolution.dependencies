@@ -1,8 +1,8 @@
 [
   {
-    "repository" : "Evolution-X-Devices/kernel_nothing_sm7325",
+    "repository" : "Willay24/android_kernel_nothing_sm7325",
     "remote"     : "github-non-los",
-    "branch"     : "bka",
+    "branch"     : "bka2",
     "target_path": "kernel/nothing/sm7325"
   },
   {
@@ -22,8 +22,8 @@
   {
     "repository": "nyxalune/packages/apps/NothingNrEnabler",
     "branch"    : "lineage-23.2",
-    "remote"    : "github-non-los,"
-    "target_path: "packages/apps/NothingNrEnabler"
+    "remote"    : "github-non-los",
+    "target_path" : "packages/apps/NothingNrEnabler"
   }
 ]
 
