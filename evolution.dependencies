@@ -20,7 +20,7 @@
     "target_path": "packages/apps/ParanoidGlyph"
   },
   {
-    "repository": "nyxalune/packages/apps/NothingNrEnabler",
+    "repository": "nyxalune/packages_apps_NothingNrEnabler",
     "branch"    : "lineage-23.2",
     "remote"    : "github-non-los",
     "target_path" : "packages/apps/NothingNrEnabler"
