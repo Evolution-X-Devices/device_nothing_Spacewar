@@ -15,6 +15,15 @@ $(call inherit-product, device/nothing/Spacewar/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# GMS
+WITH_GMS := true
+
+# Evolution X Flags
+BUILD_BCR := true
+TARGET_HAS_UDFPS := true
+TARGET_INCLUDE_BOOT_ANIMATIONS := true
+TARGET_ENABLE_BLUR := true
+
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := lineage_Spacewar
 PRODUCT_DEVICE := Spacewar

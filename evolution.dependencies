@@ -1,0 +1,29 @@
+[
+  {
+    "repository" : "Evolution-X-Devices/kernel_nothing_sm7325",
+    "remote"     : "github-non-los",
+    "branch"     : "cnb",
+    "target_path": "kernel/nothing/sm7325"
+  },
+  {
+    "repository": "hardware_nothing",
+    "target_path": "hardware/nothing"
+  },
+  {
+    "repository"  : "nyxalune/vendor_nothing_Spacewar",
+    "branch"      : "cnb",
+    "remote"      : "github-non-los",
+    "target_path" : "vendor/nothing/Spacewar"
+  },
+  {
+    "repository": "packages_apps_ParanoidGlyph",
+    "target_path": "packages/apps/ParanoidGlyph"
+  },
+  {
+    "repository": "nyxalune/packages_apps_NothingNrEnabler",
+    "branch"    : "lineage-24.0",
+    "remote"    : "github-non-los",
+    "target_path" : "packages/apps/NothingNrEnabler"
+  }
+]
+
