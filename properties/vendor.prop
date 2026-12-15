@@ -129,7 +129,6 @@ debug.sf.set_idle_timer_ms=3000
 persist.sys.sf.color_mode=0
 persist.sys.sf.color_saturation=1.0
 persist.sys.sf.disable_blurs=1
-persist.sys.sf.native_mode=268
 ro.hardware.egl=adreno
 ro.hardware.vulkan=adreno
 ro.launcher.blur.appLaunch=0
