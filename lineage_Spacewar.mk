@@ -15,9 +15,6 @@ $(call inherit-product, device/nothing/Spacewar/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-# GMS
-WITH_GMS := true
-
 # Evolution X Flags
 BUILD_BCR := true
 TARGET_HAS_UDFPS := true
