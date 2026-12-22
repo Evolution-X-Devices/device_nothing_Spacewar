@@ -1,8 +1,8 @@
 [
   {
-    "repository" : "Evolution-X-Devices/kernel_nothing_sm7325",
+    "repository" : "Willay24/android_kernel_nothing_sm7325",
     "remote"     : "github-non-los",
-    "branch"     : "cnb",
+    "branch"     : "bka3",
     "target_path": "kernel/nothing/sm7325"
   },
   {
